@@ -1,0 +1,409 @@
+media:
+  - name: images
+    label: Imagens
+    input: public/assets
+    output: /assets
+    categories:
+      - image
+  - name: documents
+    label: Documentos PDF
+    input: public/assets
+    output: /assets
+    extensions:
+      - pdf
+
+content:
+  - name: profile
+    label: Perfil & Apresentação
+    type: file
+    path: src/content/profile.json
+    format: json
+    fields:
+      - name: fullName
+        label: Nome completo
+        type: string
+        required: true
+      - name: shortName
+        label: Nome abreviado (cabeçalho)
+        type: string
+        required: true
+      - name: profession
+        label: Profissão / Cargos principais
+        type: string
+        required: true
+      - name: kicker
+        label: Subtítulo superior (Hero)
+        type: string
+      - name: heroSummary
+        label: Resumo inicial (Hero)
+        type: text
+        required: true
+      - name: portraitUrl
+        label: Fotografia de perfil
+        type: image
+        options:
+          media: images
+      - name: birthDate
+        label: Data de nascimento
+        type: string
+        required: true
+      - name: nationality
+        label: Nacionalidade
+        type: string
+        required: true
+      - name: regionSummary
+        label: Região de atuação
+        type: string
+      - name: heroMetrics
+        label: Cartões de métricas iniciais
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{value} — {label}"
+        fields:
+          - name: value
+            label: Valor em destaque
+            type: string
+            required: true
+          - name: label
+            label: Descrição
+            type: string
+            required: true
+      - name: about
+        label: Secção Sobre mim
+        type: object
+        fields:
+          - name: kicker
+            label: Etiqueta superior
+            type: string
+          - name: heading
+            label: Título principal
+            type: string
+            required: true
+          - name: paragraphs
+            label: Parágrafos de apresentação
+            type: text
+            list: true
+      - name: leadershipAndCivic
+        label: Liderança e participação cívica
+        type: object
+        fields:
+          - name: management
+            label: Direção e gerência
+            type: text
+          - name: socialPolitical
+            label: Participação associativa
+            type: text
+          - name: other
+            label: Outras atividades cívicas
+            type: string
+
+  - name: experience
+    label: Experiência Profissional
+    type: file
+    path: src/content/experience.json
+    format: json
+    fields:
+      - name: kicker
+        label: Etiqueta superior
+        type: string
+      - name: heading
+        label: Título da secção
+        type: string
+        required: true
+      - name: subtitle
+        label: Subtítulo descritivo
+        type: text
+      - name: items
+        label: Funções e cargos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{period} · {role} — {company}"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: period
+            label: Período
+            type: string
+            required: true
+          - name: location
+            label: Localização
+            type: string
+            required: true
+          - name: role
+            label: Cargo
+            type: string
+            required: true
+          - name: company
+            label: Entidade / Empresa
+            type: string
+            required: true
+          - name: sector
+            label: Setor
+            type: string
+            required: true
+          - name: current
+            label: Em exercício atual
+            type: boolean
+            default: false
+          - name: summary
+            label: Resumo da função
+            type: text
+            required: true
+          - name: highlights
+            label: Responsabilidades e destaques
+            type: string
+            list: true
+
+  - name: education
+    label: Formação e Certificados
+    type: file
+    path: src/content/education.json
+    format: json
+    fields:
+      - name: kicker
+        label: Etiqueta superior
+        type: string
+      - name: heading
+        label: Título da secção
+        type: string
+        required: true
+      - name: subtitle
+        label: Subtítulo descritivo
+        type: text
+      - name: items
+        label: Formações e UFCDs
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{year} · {title}"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: year
+            label: Ano ou intervalo
+            type: string
+            required: true
+          - name: title
+            label: Designação do curso / certificado
+            type: string
+            required: true
+          - name: institution
+            label: Entidade formadora
+            type: string
+            required: true
+          - name: hours
+            label: Carga horária (opcional)
+            type: string
+          - name: level
+            label: Nível de qualificação (opcional)
+            type: string
+          - name: category
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values:
+                - value: funeraria
+                  label: Serviços Funerários & Luto
+                - value: gestao-digital
+                  label: Gestão, Marketing & Digital
+                - value: seguranca-qualidade
+                  label: Segurança, Qualidade & Saúde
+                - value: base
+                  label: Base & Formação Pedagógica
+          - name: featured
+            label: Destacar no topo da secção
+            type: boolean
+            default: false
+          - name: modules
+            label: Módulos / UFCDs (opcional)
+            type: string
+            list: true
+
+  - name: skills
+    label: Competências e Línguas
+    type: file
+    path: src/content/skills.json
+    format: json
+    fields:
+      - name: kicker
+        label: Etiqueta superior
+        type: string
+      - name: heading
+        label: Título da secção
+        type: string
+        required: true
+      - name: subtitle
+        label: Subtítulo descritivo
+        type: text
+      - name: digitalSkills
+        label: Competências digitais e pessoais
+        type: string
+        list: true
+      - name: languages
+        label: Competências linguísticas (QECR)
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{language}"
+        fields:
+          - name: language
+            label: Língua
+            type: string
+            required: true
+          - name: isNative
+            label: Língua materna
+            type: boolean
+            default: false
+          - name: listening
+            label: Compreensão oral
+            type: string
+            required: true
+          - name: reading
+            label: Leitura
+            type: string
+            required: true
+          - name: spokenInteraction
+            label: Interação oral
+            type: string
+            required: true
+          - name: spokenProduction
+            label: Produção oral
+            type: string
+            required: true
+          - name: writing
+            label: Escrita
+            type: string
+            required: true
+      - name: drivingCategories
+        label: Categorias da carta de condução
+        type: string
+        list: true
+
+  - name: projects
+    label: Projetos (opcional)
+    type: file
+    path: src/content/projects.json
+    format: json
+    fields:
+      - name: kicker
+        label: Etiqueta superior
+        type: string
+      - name: heading
+        label: Título da secção
+        type: string
+      - name: subtitle
+        label: Subtítulo descritivo
+        type: text
+      - name: items
+        label: Lista de projetos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{year} · {title}"
+        fields:
+          - name: id
+            label: Identificador único
+            type: string
+            required: true
+          - name: title
+            label: Título do projeto
+            type: string
+            required: true
+          - name: year
+            label: Ano / Período
+            type: string
+          - name: category
+            label: Área / Categoria
+            type: string
+          - name: summary
+            label: Descrição
+            type: text
+            required: true
+          - name: image
+            label: Imagem do projeto (opcional)
+            type: image
+            options:
+              media: images
+          - name: highlights
+            label: Pontos-chave (opcional)
+            type: string
+            list: true
+          - name: link
+            label: Ligação externa (opcional)
+            type: string
+
+  - name: contacts
+    label: Contactos e CV PDF
+    type: file
+    path: src/content/contacts.json
+    format: json
+    fields:
+      - name: kicker
+        label: Etiqueta superior
+        type: string
+      - name: heading
+        label: Título da secção
+        type: string
+        required: true
+      - name: description
+        label: Descrição de contacto
+        type: text
+      - name: phoneDisplay
+        label: Telemóvel (formato visível)
+        type: string
+        required: true
+      - name: phoneRaw
+        label: Telemóvel (formato ligação tel:)
+        type: string
+        required: true
+      - name: address
+        label: Morada
+        type: object
+        fields:
+          - name: street
+            label: Rua / Localidade
+            type: string
+            required: true
+          - name: postalCity
+            label: Código postal e concelho
+            type: string
+            required: true
+      - name: emails
+        label: Endereços de correio eletrónico
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{label}: {address}"
+        fields:
+          - name: label
+            label: Etiqueta
+            type: string
+            required: true
+          - name: address
+            label: Endereço de email
+            type: string
+            required: true
+          - name: primary
+            label: Email principal
+            type: boolean
+            default: false
+      - name: pdfUrl
+        label: Ficheiro CV original (PDF)
+        type: file
+        options:
+          media: documents
+          extensions:
+            - pdf

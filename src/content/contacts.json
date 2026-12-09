@@ -1,0 +1,34 @@
+{
+  "kicker": "Contactos Diretos",
+  "heading": "Disponível para contacto profissional",
+  "description": "Contacto telefónico direto, correio eletrónico pessoal ou institucional, transferência do CV em formato PDF com a identidade do portefólio ou consulta do documento original.",
+  "phoneDisplay": "(+351) 917 766 044",
+  "phoneRaw": "+351917766044",
+  "address": {
+    "street": "Rua da Trelavinha nº3, Ameixas",
+    "postalCity": "3670-150 Paços de Vilharigues, Portugal"
+  },
+  "emails": [
+    {
+      "address": "ameixas.rui@gmail.com",
+      "label": "Pessoal",
+      "primary": true
+    },
+    {
+      "address": "ruifigueiredo@funerariafigueiredo.pt",
+      "label": "Agência Funerária",
+      "primary": false
+    },
+    {
+      "address": "casafigueiredo@sapo.pt",
+      "label": "Casa Figueiredo",
+      "primary": false
+    },
+    {
+      "address": "ruifigueiredo@mail.telepac.pt",
+      "label": "Alternativo",
+      "primary": false
+    }
+  ],
+  "pdfUrl": "/assets/aistudio/RUI_CV_7591c59a.pdf"
+}

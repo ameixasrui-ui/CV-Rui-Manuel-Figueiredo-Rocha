@@ -1,0 +1,43 @@
+{
+  "fullName": "Rui Manuel da Silva Figueiredo Rocha",
+  "shortName": "Rui Figueiredo",
+  "profession": "Sócio Gerente · Administração Empresarial · Gestão Comercial",
+  "kicker": "Portefólio Profissional · Curriculo Vitae",
+  "heroSummary": "Mais de quatro décadas de percurso contínuo entre comércio, secretariado militar no Exército Português, administração industrial e gerência empresarial em Oliveira de Frades e Vouzela, sustentado por 31 certificações profissionais e formação técnica especializada.",
+  "portraitUrl": "/assets/rui-portrait.png",
+  "birthDate": "05/03/1965",
+  "nationality": "Portuguesa",
+  "regionSummary": "Oliveira de Frades & Vouzela, Portugal",
+  "heroMetrics": [
+    {
+      "value": "1984 – Atual",
+      "label": "Mais de 40 anos de atividade profissional contínua"
+    },
+    {
+      "value": "6 Funções",
+      "label": "Comércio, Serviço Militar, Administração e Gerência"
+    },
+    {
+      "value": "31 Formações",
+      "label": "Certificação Nível 4 QRQ, Formadores e Sistemas"
+    },
+    {
+      "value": "B1 a CE",
+      "label": "7 categorias ativas de carta de condução"
+    }
+  ],
+  "about": {
+    "kicker": "Sobre mim · Perfil Pessoal e Cívico",
+    "heading": "Rigor administrativo, serviço próximo e responsabilidade contínua",
+    "paragraphs": [
+      "Nascido a 5 de março de 1965, construí um percurso profissional pautado pela estabilidade, sentido prático e capacidade de adaptação. Desde o início de carreira no retalho comercial em 1984 no Minimercado Flor Central até ao cumprimento do serviço militar como 1º Cabo Escriturário no Exército Português, consolidei bases sólidas de organização e trato institucional.",
+      "Entre 1991 e 2012 integrei os quadros administrativos da Ricaves – Sociedade Avícola, S.A., em Vouzela, assegurando funções transversais de faturação, suporte informático, compras, vendas e formação interna. Desde 2013 assumo em acumulação a gerência da Agência Funerária Figueiredo e Filhos, Lda e a responsabilidade comercial da Casa Figueiredo, em Oliveira de Frades.",
+      "A par da atividade empresarial, mantive participação cívica e associativa ativa como Vice-presidente da Associação de Pais da Escola Secundária de Vouzela e uma vivência juvenil ligada ao escutismo, complementada por formação pedagógica de formadores e qualificação técnica de Nível 4 QRQ."
+    ]
+  },
+  "leadershipAndCivic": {
+    "management": "Gerente das empresas \"Casa Figueiredo\" e \"Agência Funerária Figueiredo e Filhos, Lda\".",
+    "socialPolitical": "Vice-presidente da Associação de Pais da Escola Secundária de Vouzela.",
+    "other": "Escuteiro durante 2 anos."
+  }
+}

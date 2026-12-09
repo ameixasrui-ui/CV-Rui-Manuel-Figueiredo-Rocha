@@ -1,0 +1,47 @@
+{
+  "kicker": "Competências, Línguas e Habilitações",
+  "heading": "Aptidões digitais, comunicação e mobilidade profissional",
+  "subtitle": "Ferramentas informáticas de escritório e comunicação, competências de gestão, níveis linguísticos QECR e carta de condução até pesados articulados.",
+  "digitalSkills": [
+    "Microsoft Office",
+    "Windows em geral",
+    "Conhecimentos informáticos na ótica do utilizador",
+    "Gmail e Google Drive",
+    "Utilização da Internet como ferramenta de comunicação, investigação e pesquisa",
+    "Redes Sociais",
+    "Comunicação online via Skype e Zoom",
+    "Facilidade de aprendizagem de novos softwares",
+    "Boa capacidade de comunicação oral e escrita",
+    "Gosto pelo trabalho em equipa"
+  ],
+  "languages": [
+    {
+      "language": "Português",
+      "isNative": true,
+      "listening": "Materna",
+      "reading": "Materna",
+      "spokenInteraction": "Materna",
+      "spokenProduction": "Materna",
+      "writing": "Materna"
+    },
+    {
+      "language": "Francês",
+      "isNative": false,
+      "listening": "A1",
+      "reading": "A1",
+      "spokenInteraction": "A1",
+      "spokenProduction": "A1",
+      "writing": "A1"
+    },
+    {
+      "language": "Inglês",
+      "isNative": false,
+      "listening": "A1",
+      "reading": "A1",
+      "spokenInteraction": "A1",
+      "spokenProduction": "A1",
+      "writing": "A1"
+    }
+  ],
+  "drivingCategories": ["B1", "B", "BE", "C1", "C1E", "C", "CE"]
+}

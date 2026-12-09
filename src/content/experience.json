@@ -1,0 +1,94 @@
+{
+  "kicker": "Experiência Profissional · 1984 – Atual",
+  "heading": "Percurso de gerência, administração e serviço comercial",
+  "subtitle": "Duas direções em exercício ativo desde 2013, precedidas por 28 anos de experiência administrativa, militar e de retalho.",
+  "items": [
+    {
+      "id": "agencia-funeraria",
+      "period": "2013 – Atual",
+      "location": "Oliveira de Frades, Portugal",
+      "role": "Sócio Gerente",
+      "company": "Agência Funerária Figueiredo e Filhos, Lda",
+      "summary": "Todo o tipo de funções e responsabilidades inerentes à Agência Funerária.",
+      "highlights": [
+        "Direção operacional e administrativa da agência funerária",
+        "Organização de serviços fúnebres e procedimentos legais relativos ao óbito",
+        "Atendimento às famílias, orçamentação, faturação e serviço pós-venda"
+      ],
+      "current": true,
+      "sector": "Gestão e Serviços Funerários"
+    },
+    {
+      "id": "casa-figueiredo",
+      "period": "2013 – Atual",
+      "location": "Oliveira de Frades, Portugal",
+      "role": "Responsável de Loja",
+      "company": "Casa Figueiredo de António Luís Pereira de Figueiredo",
+      "summary": "Responsável de Compras e Vendas.",
+      "highlights": [
+        "Gestão comercial diária e atendimento ao público",
+        "Planeamento de compras, aprovisionamento e vendas",
+        "Gerência administrativa em acumulação com a atividade empresarial"
+      ],
+      "current": true,
+      "sector": "Comércio e Gestão Comercial"
+    },
+    {
+      "id": "ricaves",
+      "period": "1991 – 2012",
+      "location": "Vouzela, Portugal",
+      "role": "Administrativo",
+      "company": "Ricaves – Sociedade Avícola, S.A.",
+      "summary": "Formação, Faturação, Informática, Compras, Vendas.",
+      "highlights": [
+        "21 anos de exercício contínuo em estrutura empresarial industrial",
+        "Gestão de faturação, processos de compras e apoio às vendas",
+        "Suporte informático interno e coordenação de ações de formação"
+      ],
+      "current": false,
+      "sector": "Administração Empresarial"
+    },
+    {
+      "id": "flor-central-2",
+      "period": "1987 – 1990",
+      "location": "Oliveira de Frades, Portugal",
+      "role": "Responsável de Compras e Vendas",
+      "company": "Minimercado Flor Central, Lda",
+      "summary": "Responsável pelas compras, vendas, reposição de stocks.",
+      "highlights": [
+        "Regresso ao retalho alimentar após cumprimento do serviço militar",
+        "Controlo de existências, encomendas a fornecedores e atendimento direto"
+      ],
+      "current": false,
+      "sector": "Retalho e Aprovisionamento"
+    },
+    {
+      "id": "exercito",
+      "period": "1986 – 1987",
+      "location": "Lamego e Lisboa, Portugal",
+      "role": "1º Cabo Escriturário",
+      "company": "Exército Português – Centro de Instruções de Operações Especiais",
+      "summary": "Escriturário na Secretaria de Sargentos e Praças no EMGFA - Estado Maior General das Forças Armadas.",
+      "highlights": [
+        "Secretariado administrativo na Secretaria de Sargentos e Praças",
+        "Funções exercidas em Lamego e no EMGFA em Lisboa"
+      ],
+      "current": false,
+      "sector": "Serviço Militar e Secretariado"
+    },
+    {
+      "id": "flor-central-1",
+      "period": "1984 – 1986",
+      "location": "Oliveira de Frades, Portugal",
+      "role": "Responsável de Compras e Vendas",
+      "company": "Minimercado Flor Central, Lda",
+      "summary": "Responsável pelas compras, vendas, reposição de stocks.",
+      "highlights": [
+        "Início do percurso profissional na gestão de compras e vendas",
+        "Reposição de stocks e acompanhamento diário de loja"
+      ],
+      "current": false,
+      "sector": "Retalho e Aprovisionamento"
+    }
+  ]
+}

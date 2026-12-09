@@ -1,0 +1,330 @@
+{
+  "kicker": "Educação e Formação · 31 Registos Certificados",
+  "heading": "Qualificação contínua em gestão, sistemas e serviços funerários",
+  "subtitle": "Inclui Certificação Profissional Nível 4 QRQ, Formação Inicial de Formadores e 990 horas em Operação de Sistemas Informáticos.",
+  "items": [
+    {
+      "id": "ufcd-9216",
+      "year": "2021",
+      "title": "UFCD 9216 - Meios de Comunicação Digital",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "category": "gestao-digital",
+      "featured": false
+    },
+    {
+      "id": "ufcd-10746",
+      "year": "2020",
+      "title": "UFCD 10746 - Segurança e Saúde no Trabalho - Situações Epidémicas/Pandémicas",
+      "institution": "ANECRA - Associação Nacional das Empresas do Comércio e da Reparação Automóvel",
+      "hours": "25 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "ufcd-10253",
+      "year": "2020",
+      "title": "UFCD 10253 - Edição de Imagem - Iniciação",
+      "institution": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda",
+      "hours": "25 horas",
+      "category": "gestao-digital",
+      "featured": false
+    },
+    {
+      "id": "prevencao-covid",
+      "year": "2020",
+      "title": "Formação Profissional de Medidas de Prevenção - COVID19",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "8 horas",
+      "category": "seguranca-qualidade",
+      "featured": false,
+      "modules": [
+        "Etiqueta Respiratória (2 horas)",
+        "Técnicas de Higienização (2 horas)",
+        "Utilização de Máscara de Proteção (2 horas)",
+        "Conduta Social na Empresa (2 horas)"
+      ]
+    },
+    {
+      "id": "saude-mental-covid",
+      "year": "2020",
+      "title": "Formação Profissional de Saúde Mental em Tempo de Pandemia - COVID19",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "4 horas",
+      "category": "seguranca-qualidade",
+      "featured": false,
+      "modules": [
+        "Módulo 1 - Regras de Ouro em Tempo de Pandemia (1:15 horas)",
+        "Módulo 2 - O Luto em Tempo de Pandemia (1:15 horas)",
+        "Módulo 3 - O Impacto do Isolamento nas Perturbações do Comportamento Alimentar (1:30 horas)"
+      ]
+    },
+    {
+      "id": "ufcd-8986",
+      "year": "2019",
+      "title": "UFCD 8986 - Ergonomia e Movimentação Manual de Cargas",
+      "institution": "ANECRA - Associação Nacional das Empresas do Comércio e da Reparação Automóvel",
+      "hours": "25 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "cert-funerarios-nivel4",
+      "year": "2018",
+      "title": "Certificação Profissional em Técnico/a de Serviços Funerários",
+      "institution": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda",
+      "level": "Nível 4 QRQ",
+      "category": "funeraria",
+      "featured": true,
+      "modules": [
+        "UFCD 2121 - Comunicar aplicando técnicas para lidar com o luto",
+        "UFCD 2123 - Organizar um funeral",
+        "UFCD 2125 - Efetuar uma intervenção de tanopraxia",
+        "UFCD 2126 - Efetuar a venda de produtos",
+        "UFCD 2127 - Organizar e gerir uma agência funerária",
+        "UFCD 2129 - Elaborar os planos operacionais de marketing",
+        "UFCD 2130 - Publicitar e promover os produtos e serviços da empresa",
+        "UFCD 2131 - Aplicar procedimentos de fidelização de clientes",
+        "UFCD 2132 - Tratar reclamações de clientes de acordo com os procedimentos estabelecidos",
+        "UFCD 2133 - Organizar o serviço pós-venda"
+      ]
+    },
+    {
+      "id": "ufcd-5641",
+      "year": "2015",
+      "title": "UFCD 5641 - Tanatoestética",
+      "institution": "Aidlearn - Consultoria em Recursos Humanos, Lda",
+      "hours": "50 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "estrategia-marketing",
+      "year": "2014 – 2015",
+      "title": "Curso de Formação Profissional de Estratégia de Marketing",
+      "institution": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda",
+      "hours": "57 horas",
+      "category": "gestao-digital",
+      "featured": false,
+      "modules": [
+        "Marketing: Conceitos, Definições e Princípios Básicos (5 horas)",
+        "Marketing: Estudo de Mercado, Segmentação e Análise Externa (5 horas)",
+        "Marketing: Análise Interna, Fatores de Sucesso e Posicionamento no Mercado (5 horas)",
+        "Objetivos de Marketing e Marketing Relacional (5 horas)",
+        "Marketing Operacional e Gestão do Produto (5 horas)",
+        "Gestão de Preço e Estudo de Casos (5 horas)",
+        "Marketing de Serviços e Gestão da Comunicação (5 horas)",
+        "Gestão de Distribuição, de Pessoas, Processos e Evidências Físicas (5 horas)",
+        "Estratégias de Marketing: Fatores Globais de Implementação (5 horas)",
+        "Módulo 7 - Marketing Digital (4 horas)",
+        "Módulo 8 - Mail Marketing (4 horas)",
+        "Módulo 9 - Seminário de Encerramento (4 horas)"
+      ]
+    },
+    {
+      "id": "gimp-edicao",
+      "year": "2014",
+      "title": "Curso de Formação Profissional de Programa de Edição de Imagens - GIMP",
+      "institution": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda",
+      "hours": "9 horas",
+      "category": "gestao-digital",
+      "featured": false,
+      "modules": [
+        "GIMP: Conceitos Básicos e Principais Funções (3 horas)",
+        "GIMP: Configuração de Logotipos (3 horas)",
+        "GIMP: Stilings, Retoques e Configurações de Imagens (3 horas)"
+      ]
+    },
+    {
+      "id": "backoffice-website",
+      "year": "2014",
+      "title": "Curso de Formação Profissional de Backoffice Website",
+      "institution": "Rui Pena & Associados - Gabinete de Consultoria, Estudos e Formação, Lda",
+      "hours": "16 horas",
+      "category": "gestao-digital",
+      "featured": false,
+      "modules": [
+        "Módulo 2 - Criação de \"Menus\" e \"Páginas\" (6 horas)",
+        "Módulo 5 - Templates: Alternativas e Personalização (5 horas)",
+        "Módulo 6 - Introdução à Linguagem HTML e CSS (5 horas)"
+      ]
+    },
+    {
+      "id": "ufcd-7849",
+      "year": "2014",
+      "title": "UFCD 7849 - Implementação de um Sistema de Gestão da Qualidade",
+      "institution": "ANECRA - Associação Nacional das Empresas do Comércio e da Reparação Automóvel",
+      "hours": "50 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "ufcd-5639",
+      "year": "2013",
+      "title": "UFCD 5639 - Tanatologia",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "50 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "seminario-morte",
+      "year": "2013",
+      "title": "Seminário \"O Profissional e a sua Relação com a Morte\"",
+      "institution": "Associação de Agentes Funerários do Centro",
+      "hours": "7 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "ufcd-3772",
+      "year": "2012 – 2013",
+      "title": "UFCD 3772 - Informática na Ótica do Utilizador - Fundamentos",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "25 horas",
+      "category": "gestao-digital",
+      "featured": false
+    },
+    {
+      "id": "tacografos",
+      "year": "2011",
+      "title": "Formação de Manuseamento de Tacógrafos Analógicos e Digitais e Livretes Individuais de Controlo",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "8 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "ufcd-5646",
+      "year": "2010 – 2011",
+      "title": "UFCD 5646 - Prevenção de Riscos na Atividade Funerária",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "50 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "ufcd-5645",
+      "year": "2010 – 2011",
+      "title": "UFCD 5645 - Orçamentação e Faturação de Produtos e Serviços Funerários",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "25 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "ufcd-5643",
+      "year": "2010 – 2011",
+      "title": "UFCD 5643 - Legislação Laboral e Atividade Funerária",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "25 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "ufcd-5637",
+      "year": "2010 – 2011",
+      "title": "UFCD 5637 - Procedimentos Burocráticos Relativos ao Óbito",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "50 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "ufcd-5636",
+      "year": "2010 – 2011",
+      "title": "UFCD 5636 - Psicologia do Luto",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "25 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "congresso-aetic",
+      "year": "2010",
+      "title": "I Congresso AETIC - «Aprender e Ensinar com TIC»",
+      "institution": "ENDU - Energias Educativas",
+      "category": "gestao-digital",
+      "featured": false
+    },
+    {
+      "id": "bem-estar-animal",
+      "year": "2010",
+      "title": "Curso de Formação Profissional de Bem-Estar Animal",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "2 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "formacao-formadores",
+      "year": "2008 – 2009",
+      "title": "Curso de Formação Pedagógica Inicial de Formadores",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "97,50 horas",
+      "category": "base",
+      "featured": true
+    },
+    {
+      "id": "hst-carnes",
+      "year": "2008",
+      "title": "Curso de Formação Profissional – Higiene e Segurança no Trabalho na Indústria das Carnes",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "30 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "hsa-carnes",
+      "year": "2008",
+      "title": "Curso de Formação Profissional – Higiene e Segurança Alimentar no Sector das Carnes",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "15 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "primeiros-socorros",
+      "year": "2008",
+      "title": "Curso de Formação Profissional – Primeiros Socorros",
+      "institution": "Ambiformed, Ambiente, Higiene, Segurança e Saúde no Trabalho, Unipessoal, Lda",
+      "hours": "21 horas",
+      "category": "seguranca-qualidade",
+      "featured": false
+    },
+    {
+      "id": "primavera-rh",
+      "year": "2007",
+      "title": "Curso - Primavera Recursos Humanos LP7 · Tecnologias de Informação e Comunicação",
+      "institution": "Novitec, Lda - Viseu",
+      "hours": "8 horas",
+      "category": "gestao-digital",
+      "featured": false
+    },
+    {
+      "id": "tanotopraxia-2007",
+      "year": "2007",
+      "title": "Curso de Tanotopraxia e Tanatoestética",
+      "institution": "Génesis, Formação e Gestão, Lda",
+      "hours": "12 horas",
+      "category": "funeraria",
+      "featured": false
+    },
+    {
+      "id": "habilitacoes-12",
+      "year": "1988 – 1989",
+      "title": "Certificado de Habilitações 12º Ano",
+      "institution": "Ministério da Educação",
+      "category": "base",
+      "featured": true
+    },
+    {
+      "id": "operadores-sistemas",
+      "year": "1987",
+      "title": "Curso de Formação de Operadores de Sistemas Informáticos",
+      "institution": "GOING – Grupo de Organização Informática e Gestão de Empresas, Lda",
+      "hours": "990 horas",
+      "category": "base",
+      "featured": true
+    }
+  ]
+}
