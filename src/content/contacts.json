@@ -10,23 +10,23 @@
   },
   "emails": [
     {
-      "address": "ameixas.rui@gmail.com",
       "label": "Pessoal",
+      "address": "ameixas.rui@gmail.com",
       "primary": true
     },
     {
-      "address": "ruifigueiredo@funerariafigueiredo.pt",
       "label": "Agência Funerária",
+      "address": "ruifigueiredo@funerariafigueiredo.pt",
       "primary": false
     },
     {
-      "address": "casafigueiredo@sapo.pt",
       "label": "Casa Figueiredo",
+      "address": "geral@casafigueiredo.pt",
       "primary": false
     },
     {
-      "address": "ruifigueiredo@mail.telepac.pt",
       "label": "Alternativo",
+      "address": "ameixas.rui@outlook.pt",
       "primary": false
     }
   ],
